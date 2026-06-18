@@ -165,7 +165,7 @@ export interface Disclaimer {
 
 // COMPONENTS
 export interface CallToAction extends Omit<HTMLAttributes<'a'>, 'slot'> {
-  variant?: 'primary' | 'secondary' | 'tertiary' | 'link';
+  variant?: 'primary' | 'secondary' | 'accent' | 'tertiary' | 'link';
   text?: string;
   icon?: string;
   classes?: Record<string, string>;
@@ -205,6 +205,7 @@ export interface Stats extends Omit<Headline, 'classes'>, Widget {
 
 export interface Pricing extends Omit<Headline, 'classes'>, Widget {
   prices?: Array<Price>;
+  currency?: string;
 }
 
 export interface Testimonials extends Omit<Headline, 'classes'>, Widget {
